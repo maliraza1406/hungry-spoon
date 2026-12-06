@@ -11,7 +11,7 @@ Hungry-Spoon is a recipe-finder web application that allows users to search for 
 - Easy to extend and customize
 
 **How to Use:**
-1. Clone the repository: `git clone https://github.com/Muhammad-Ali-16/hungry-spoon.git`
+1. Clone the repository: `git clone https://github.com/maliraza1406/hungry-spoon.git`
 2. Install dependencies : `npm install`
 3. Run the app: `npm run dev`
 4. Search and explore recipes
@@ -22,4 +22,4 @@ Hungry-Spoon is a recipe-finder web application that allows users to search for 
 - `app.js` — handles search and recipe display
 - Assets — images/icons used in the app
 
-**Author:** Muhammad Ali — [GitHub Profile](https://github.com/Muhammad-Ali-16)
+**Author:** Muhammad Ali — [GitHub Profile](https://github.com/maliraza1406)
